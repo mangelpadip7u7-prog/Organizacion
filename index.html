@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>STYLE HOUSE</title>
+<link rel="stylesheet" href="stayles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Tienda de Ropa</h1>
+    <p>STYLE HOUSE</p>
+</header>
+
+<section class="productos">
+
+    <div class="producto">
+        <h3>Polera</h3>
+        <p>50 Bs</p>
+        <button onclick="agregarCarrito('Polera', 50)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <h3>Pantalón</h3>
+        <p>120 Bs</p>
+        <button onclick="agregarCarrito('Pantalón', 120)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <h3>Chaqueta</h3>
+        <p>200 Bs</p>
+        <button onclick="agregarCarrito('Chaqueta', 200)">Agregar</button>
+    </div>
+
+</section>
+
+<section class="carrito">
+    <h2>Carrito</h2>
+    <ul id="carrito"></ul>
+    <p id="total">Total: 0 Bs</p>
+    <button onclick="comprar()">Finalizar Compra</button>
+</section>
+
+<button class="btn-admin" onclick="abrirLogin()">Informe</button>
+
+<div id="loginAdmin" class="modal">
+    <div class="modal-content">
+        <h3>Acceso Administrador</h3>
+        <input type="password" id="password" placeholder="Ingrese contraseña">
+        <button onclick="verificarLogin()">Entrar</button>
+    </div>
+</div>
+
+<div id="panelInforme" class="modal">
+    <div class="modal-content">
+        <h2> Informe de Ventas</h2>
+        <ul id="listaInforme"></ul>
+        <button onclick="exportarExcel()">Exportar a Excel</button>
+        <button onclick="borrarHoy()">Borrar registros de hoy</button>
+        <button onclick="cerrarInforme()">Cerrar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
